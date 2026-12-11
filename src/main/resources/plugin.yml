@@ -1,0 +1,14 @@
+name: Phase
+version: 1.0.0
+main: com.example.phase.Phase
+api-version: "26.1"
+description: A spear that phases you into astral form when you lunge.
+commands:
+  phase:
+    description: Give the Phase spear, change its Lunge level, or reload config
+    usage: /phase <give|lunge <level>|reload>
+    permission: phase.use
+permissions:
+  phase.use:
+    description: Use the /phase command
+    default: op
